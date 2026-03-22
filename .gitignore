@@ -1,0 +1,4 @@
+node_modules/
+.env
+.weixin-token.json
+.claude
